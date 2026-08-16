@@ -1,0 +1,20 @@
+{
+  "key.categories.custom_glow_enchantment_outline": "Custom Glow Enchantment Outline",
+  "key.custom_glow_enchantment_outline.open_config": "Open Outline Settings",
+  "screen.custom_glow_enchantment_outline.config.title": "Custom Glow Enchantment Settings",
+  "screen.custom_glow_enchantment_outline.config.section.weapons": "Weapons/Tools Settings",
+  "screen.custom_glow_enchantment_outline.config.section.totem": "Totem of Undying Settings",
+  "screen.custom_glow_enchantment_outline.config.outline_enabled": "Outline: %s",
+  "screen.custom_glow_enchantment_outline.config.color": "Color:",
+  "screen.custom_glow_enchantment_outline.config.reset_color": "Reset",
+  "screen.custom_glow_enchantment_outline.config.style": "Outline Style: %s",
+  "screen.custom_glow_enchantment_outline.style.thin": "Thin",
+  "screen.custom_glow_enchantment_outline.style.thick": "Thick",
+  "screen.custom_glow_enchantment_outline.style.large": "Large",
+  "screen.custom_glow_enchantment_outline.config.rainbow": "RGB Mode: %s",
+  "screen.custom_glow_enchantment_outline.rainbow.off": "Off",
+  "screen.custom_glow_enchantment_outline.rainbow.global": "On",
+  "screen.custom_glow_enchantment_outline.config.rainbow_speed": "RGB Speed: %s",
+  "screen.custom_glow_enchantment_outline.config.alert": "Durability Alert: %s",
+  "screen.custom_glow_enchantment_outline.config.shield": "Shield Outline: %s"
+}
