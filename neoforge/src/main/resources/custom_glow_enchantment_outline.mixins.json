@@ -1,0 +1,20 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.mouba.custom_glow_enchantment_outline.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "client": [
+    "ChunkSectionsToRenderMixin",
+    "ItemInHandRendererMixin",
+    "ItemModelResolverMixin",
+    "ItemTransformMixin",
+    "ItemStackRenderStateMixin",
+    "LayerRenderStateMixin",
+    "ShieldSpecialRendererMixin",
+    "SubmitNodeCollectionMixin",
+    "TridentSpecialRendererMixin"
+  ]
+}
