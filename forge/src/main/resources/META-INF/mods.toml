@@ -1,0 +1,34 @@
+modLoader="javafml"
+loaderVersion="${loader_version_range}"
+license="${mod_license}"
+
+[[mods]]
+modId="${mod_id}"
+version="${mod_version}"
+displayName="${mod_name}"
+logoFile="custom_glow_logo.png"
+authors="Mouba"
+description='''
+Custom Glow Enchantment Outline draws a fully configurable colored outline around enchanted items held in your hand -- first person and third person (including other players).
+
+Open the config with F7: pick a solid HEX color, a rainbow-cycling color, an outline thickness, and a low-durability alert mode that overrides the outline to a blinking red when a held enchanted item's durability drops to 2% or below.
+
+Client-side only. No server component.
+'''
+
+[[mixins]]
+config="${mod_id}.mixins.json"
+
+[[dependencies.${mod_id}]]
+    modId="forge"
+    mandatory=true
+    versionRange="${loader_version_range}"
+    ordering="NONE"
+    side="CLIENT"
+
+[[dependencies.${mod_id}]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="${minecraft_version_range}"
+    ordering="NONE"
+    side="CLIENT"

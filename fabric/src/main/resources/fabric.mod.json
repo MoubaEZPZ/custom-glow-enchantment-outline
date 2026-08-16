@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "${mod_id}",
+  "version": "${mod_version}",
+  "name": "${mod_name}",
+  "description": "${mod_description}",
+  "authors": [
+    "${mod_authors}"
+  ],
+  "license": "All-Rights-Reserved",
+  "icon": "custom_glow_logo.png",
+  "environment": "client",
+  "entrypoints": {
+    "main": [
+      "com.mouba.custom_glow_enchantment_outline.CustomGlowEnchantmentOutline"
+    ],
+    "client": [
+      "com.mouba.custom_glow_enchantment_outline.client.CustomGlowEnchantmentOutlineClient"
+    ]
+  },
+  "mixins": [
+    "custom_glow_enchantment_outline.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "minecraft": "~1.21.1",
+    "fabric-api": "*"
+  }
+}
