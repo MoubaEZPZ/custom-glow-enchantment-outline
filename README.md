@@ -1,4 +1,4 @@
-# Custom Glow Enchantment Outline — Minecraft 26.2
+# Custom Glow Enchantment Outline - Minecraft 26.2
 
 A client-side Minecraft mod that draws a bright, fully customizable outline around **enchanted held
 items** and the **Totem of Undying**, in first and third person.
